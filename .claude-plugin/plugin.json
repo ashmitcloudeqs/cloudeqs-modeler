@@ -1,0 +1,9 @@
+{
+  "name": "modeler",
+  "version": "0.1.0",
+  "description": "Turns a business requirement (file, Linear ticket, Notion page, or pasted text) into a developer-ready data model specification, and publishes it as a Notion page. Run /modeler.",
+  "author": {
+    "name": "CloudEQS"
+  },
+  "keywords": ["data-modeling", "dbt", "snowflake", "notion", "linear", "requirements"]
+}

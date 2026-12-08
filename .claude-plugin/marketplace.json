@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cloudeqs-modeler",
+  "description": "CloudEQS data modeling plugin",
+  "owner": {
+    "name": "CloudEQS"
+  },
+  "plugins": [
+    {
+      "name": "modeler",
+      "source": "./",
+      "description": "Requirement to data model specification and Notion page. Run /modeler with a file, Linear ticket, Notion page, or text."
+    }
+  ]
+}
